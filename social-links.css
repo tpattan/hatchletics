@@ -1,0 +1,11 @@
+/* Local SVG icons; no external requests or social scripts. */
+.hatchletics-social-links{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px;margin:16px 0 0;color:inherit}
+.hatchletics-social-links a{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;box-sizing:border-box;flex:0 0 44px;border-radius:50%;color:inherit;text-decoration:none;opacity:.8;transition:opacity .15s,background-color .15s}
+.hatchletics-social-links a:hover{opacity:1;background-color:rgba(255,255,255,.08)}
+.hatchletics-social-links a:focus-visible{opacity:1;outline:2px solid currentColor;outline-offset:3px}
+.hatchletics-social-links svg{display:block;width:20px;height:20px;fill:currentColor}
+.footer>.hatchletics-social-links{justify-content:flex-start;margin-top:12px}
+.hatchletics-social-story{margin-top:24px}
+.hatchletics-social-story>p{margin:0;font-size:.9rem;font-weight:600}
+.hatchletics-social-story>.hatchletics-social-links{justify-content:flex-start;margin-top:6px}
+@media(prefers-reduced-motion:reduce){.hatchletics-social-links a{transition:none}}
