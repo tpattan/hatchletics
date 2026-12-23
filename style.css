@@ -92,3 +92,6 @@ footer { color: var(--mute); font-size: 14px; padding-top: 24px; padding-bottom:
   header a.brand span { display: none; }
   .hero h1 { font-size: 32px; }
 }
+
+:root{color-scheme:light}body{font-size:17px;line-height:1.7}a:focus-visible{outline:3px solid #153fba;outline-offset:5px}header{flex-wrap:wrap}nav{flex-wrap:wrap}.card{scroll-margin-top:24px}
+:root{color-scheme:dark}a:focus-visible{outline-color:var(--energy)}
